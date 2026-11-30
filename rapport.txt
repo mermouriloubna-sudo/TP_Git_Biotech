@@ -3,3 +3,5 @@ Il permet de revenir en arriere en cas d'erreur et de tester de nouvelles foncti
 GitHub heberge ces depots a distance et facilite le partage et la sauvegarde du travail.
 Dans ce TP, j'ai appris a cloner un depot dans Colab, creer un fichier, valider des changements et pousser vers GitHub.
 L'utilisation des branches permet d'organiser le developpement de maniere propre et securisee.
+
+Projet biotechnologique : suivi et versionnement de scripts d'analyse de donnees biologiques et toxicologiques afin de garantir la reproductibilite des resultats.
